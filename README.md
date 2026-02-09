@@ -17,25 +17,37 @@ Jednoduchý systém pro správu ticketů a technické podpory.
 ![Tickets List](screenshots/tickets-list.png)
 *Hlavní stránka se seznamem všech ticketů s barevnými statusovými štítky a počtem komentářů*
 
-### Vyhledávání a filtrování
-![Search and Filter](screenshots/search-filter.png)
-*Vyhledávání ticketů podle textu a filtrování podle statusu*
-
-### Detail ticketu
-![Ticket Detail](screenshots/ticket-detail.png)
-*Detailní zobrazení ticketu s informacemi*
-
-### Ticket s komentáři
-![Ticket with Comments](screenshots/ticket-with-comments.png)
-*Zobrazení komentářů s časovými razítky*
-
-### Vytvoření nového ticketu
-![New Ticket](screenshots/new-ticket.png)
+### Formulář pro vytvoření ticketu
+![New Ticket Form](screenshots/new-ticket-form.png)
 *Formulář pro vytvoření nového ticketu s validacemi*
 
-### Editace ticketu
-![Edit Ticket](screenshots/edit-ticket.png)
-*Úprava existujícího ticketu*
+### Vyplněný formulář
+![New Ticket](screenshots/new-ticket.png)
+*Připravený ticket před odesláním*
+
+### Úspěšně vytvořený ticket
+![Ticket Created](screenshots/ticket-created.png)
+*Potvrzení po úspěšném vytvoření ticketu*
+
+### Seznam ticketů po vytvoření
+![Tickets After Create](screenshots/tickets-after-create.png)
+*Aktualizovaný seznam ticketů s nově vytvořeným*
+
+### Přidání komentáře
+![Add Comment](screenshots/add-comment.png)
+*Formulář pro přidání komentáře k ticketu*
+
+### Detail ticketu s komentáři
+![Ticket with Comments](screenshots/ticket-detail-with-comments.png)
+*Zobrazení ticketu s komentáři a časovými razítky*
+
+### Změna statusu ticketu
+![Status Updated](screenshots/ticket-status-updated.png)
+*Ticket s aktualizovaným statusem*
+
+### Aplikované vyhledávání a filtry
+![Search Filter Applied](screenshots/search-filter-applied.png)
+*Výsledky po aplikaci vyhledávání a filtrování podle statusu*
 
 ## Technologie
 
