@@ -69,7 +69,7 @@ Jednoduchý systém pro správu ticketů a technické podpory.
 
 Naklonujte a nainstalujte:
 ```bash
-git clone <repository-url>
+git clone https://github.com/LiudmilaTa/Mini_Helpdesk.git
 cd mini_helpdesk
 ```
 
