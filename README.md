@@ -143,11 +143,19 @@ end
 
 ## Testování
 
+Příprava testovací databáze:
+
+```bash
+rails db:test:prepare
+```
+
 Spuštění testů:
 
 ```bash
 rails test
 ```
+
+**Poznámka:** Automaticky generované testy pro CommentsController vyžadují úpravu, protože komentáře jsou implementovány jako vložený zdroj v rámci ticketů (nested resource). Testy pro TicketsController fungují správně.
 
 ## Aktuální omezení
 
