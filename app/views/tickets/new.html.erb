@@ -1,0 +1,11 @@
+<% content_for :title, "New Ticket" %>
+
+<div class="container mt-5">
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <%= link_to "← Back to tickets", tickets_path, class: "btn btn-secondary" %>
+  </div>
+
+  <h1 class="mb-4">New Ticket</h1>
+
+  <%= render "form", ticket: @ticket %>
+</div>
