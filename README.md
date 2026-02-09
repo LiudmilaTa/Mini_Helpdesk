@@ -70,7 +70,7 @@ Jednoduchý systém pro správu ticketů a technické podpory.
 Naklonujte a nainstalujte:
 ```bash
 git clone https://github.com/LiudmilaTa/Mini_Helpdesk.git
-cd mini_helpdesk
+cd Mini_Helpdesk
 ```
 
 Nainstalujte závislosti:
@@ -155,7 +155,11 @@ Spuštění testů:
 rails test
 ```
 
-**Poznámka:** Automaticky generované testy pro CommentsController vyžadují úpravu, protože komentáře jsou implementovány jako vložený zdroj v rámci ticketů (nested resource). Testy pro TicketsController fungují správně.
+**Poznámka:** Automaticky generované testy vyžadují úpravu:
+- **CommentsController** - testy očekávají standalone routes (např. `/comments/:id`) místo nested resource (`/tickets/:ticket_id/comments`)
+- **Fixtures** - testovací data neodpovídají validacím modelů (minimální délky polí)
+
+Samotná aplikace funguje správně, testy je třeba adaptovat na implementovanou architekturu. V produkčním projektu by bylo nutné přepsat testy podle skutečné maršrutizace a vytvořit validní fixtures.
 
 ## Aktuální omezení
 
